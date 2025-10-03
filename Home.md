@@ -33,3 +33,4 @@
 *   **Память (ОЗУ):** Не менее 2 ГБ.
 
 #1
+https://github.com/gegeugeg/smart-todo-srs/issues/1
