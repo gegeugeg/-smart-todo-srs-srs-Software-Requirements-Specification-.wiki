@@ -32,5 +32,4 @@
 *   **Операционная система:** Windows 10/11, macOS Catalina и новее, или современный браузер.
 *   **Память (ОЗУ):** Не менее 2 ГБ.
 
-
-https://github.com/gegeugeg/smart-todo-srs/issues/1](https://github.com/gegeugeg/-smart-todo-srs-srs-Software-Requirements-Specification-/issues/1
+https://github.com/gegeugeg/-smart-todo-srs-srs-Software-Requirements-Specification-/issues/1
